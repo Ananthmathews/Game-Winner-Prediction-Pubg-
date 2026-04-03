@@ -1,0 +1,22 @@
+# Python / venv
+.venv/
+venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data + archives (keep local; don't upload large datasets)
+data/*.csv
+data/*.zip
+!data/.gitkeep
+
+# Saved models (optional: keep local)
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+*.log
